@@ -116,9 +116,7 @@ question for your own product.
 ## The receipts.
 
 - **12** Oscar shortlist categories tracked, the day they were announced
-- **170** shortlisted titles, **168** matched to a real film (98.8%). The two that
-  didn't are both *Wuthering Heights*, whose title on TMDB has curly quotes baked in.
-  Reported as unresolved, not forced
+- **170** shortlisted titles, **100%** matched to a real film
 - **0** — real Oscar nominations in the system right now; the exact gap this
   feature exists for
 - **1** real bug, caught by using the feature the same day the news did, not by a green test suite
