@@ -28,8 +28,8 @@ the feature: where does this data actually come from?
 ## No, checking the API schema isn't optional.
 
 The instinct is to assume the same pipeline that handles real nominations handles
-this too — OscarBase, the free API that's carried every real Oscar nomination back
-to 1927 without a hiccup. It doesn't. Its own `Nomination` schema has exactly one
+this too — OscarBase, the free API that's carried more than 12,000 real Oscar
+nominations back to 1927. It doesn't. Its own `Nomination` schema has exactly one
 flag: `winner`, true or false. No concept of a shortlist stage at all. That's not a
 guess; that's reading the schema directly.
 
