@@ -39,7 +39,7 @@ every time, no matter how the request is dressed up. Same finding as every earli
 post in this series — a claim that data exists somewhere isn't the same as data you
 can actually use.
 
-What was left: a single trade journalist's own writeup, published the day of the
+What was left: a single awards writer's own writeup, published the day of the
 announcement, transcribed by hand into the app. Not glamorous. Correct, and the only
 thing that was actually true that day — which, this far into the series, is the
 whole pattern. Manual entry isn't the fallback here. It's the plan, same as it's
@@ -116,7 +116,7 @@ question for your own product.
 ## The receipts.
 
 - **12** Oscar shortlist categories tracked, the day they were announced
-- **170** shortlisted titles, **100%** matched to a real film
+- **170** shortlist spots (118 films), 100% matched
 - **0** — real Oscar nominations in the system right now; the exact gap this
   feature exists for
 - **1** real bug, caught by using the feature the same day the news did, not by a green test suite
