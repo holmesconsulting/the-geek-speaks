@@ -7,7 +7,7 @@ tags: [ai, claude, "product development", hcgi, oscars]
 thumbnail-img: /assets/img/posts/act-shortlist-sq.jpg
 cover-img: /assets/img/posts/act-shortlist-header.jpg
 share-img: /assets/img/posts/act-shortlist-og.jpg
-excerpt: "The Academy's 99th Oscars shortlists landed today: twelve categories, 170 titles, none of them nominees. Getting them into ACT the same day meant checking where the data really comes from, keeping a weaker claim weak, and catching a tab that vanished in the only window it exists for."
+excerpt: "The Academy's 99th Oscars shortlists landed today: twelve categories, 170 shortlist spots, 118 different films, none of them nominees. Getting them into ACT the same day meant checking where the data really comes from, keeping a weaker claim weak, and catching a tab that vanished in the only window it exists for."
 ---
 *This post is a dispatch in the ACT development series on [The Geek Speaks](https://thegeekspeaks.io), out of order because the Academy doesn't wait for my publishing schedule.*
 
@@ -15,11 +15,11 @@ excerpt: "The Academy's 99th Oscars shortlists landed today: twelve categories, 
 - Part 2: ["The Stage Was Built Before the First Note."](https://thegeekspeaks.io/act-the-infrastructure/)
 - Part 3: ["Every Player Had to Audition First."](https://thegeekspeaks.io/act-the-data/)
 
-Today the Academy told the world who's still in contention for a dozen categories —
-Documentary, International Feature, the below-the-line crafts like Score, Sound, and
-Visual Effects — weeks before the real nominations narrow the field in January.
-Twelve categories, 170 titles between them. None of them are nominees. All of them
-are close.
+Today the Academy told the world who's still in contention in a dozen categories —
+Documentary Feature and Short, International Feature, and below-the-line crafts like
+Score, Sound and Visual Effects — five weeks before the real nominations on January 21.
+Twelve categories, 170 shortlist spots, 118 different films. None of them are nominees.
+All of them are close.
 
 I wanted that list inside [Awards Ceremony Tracker](https://awardsceremonytracker.com)
 the same day it existed. Which meant answering a question before writing a line of
